@@ -1,0 +1,1 @@
+**__https://github.com/Mosaaahkmy/Mosaaahkmy82.wiki.git**
